@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-senden-primary: #ff8c52;
+  --color-senden-secondary: #fff0c5;
+  --color-senden-teal: #359fa0;
+  --color-senden-mint: #8ad6d1;
+}
